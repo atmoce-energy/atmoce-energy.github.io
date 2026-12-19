@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026-12-13 · 能源数字化的每日简报</title><link rel="stylesheet" href="../style.css"></head><body>
+<div class="wrap"><header><p class="site">能源数字化的每日简报</p><nav class="tabs"><a href="../index.html">今日简报</a><a href="../europe.html">往期欧洲简报</a><a href="../apac.html">往期亚太简报</a><a href="../anz.html">往期澳新简报</a><a href="../mea.html">往期中东非简报</a></nav></header>
+<main><div class="hero"><span class="date">2026-12-13</span><h1>2026-12-13 简报全文 · 5 条</h1></div><p class="note">说明：本期收录 12-10 至 12-12 的信息（欧洲当地时间），已排除近 7 天往期收录过的内容；第 4 条为 12-11 期荷兰户储"双重能源税"的后续进展。周末新稿较少；西班牙、泰国近 24 小时没有检索到值得收录的新稿；思格、特斯拉、德业、Enphase、EcoFlow、阳光电源没有新的软件或平台公告（Fox ESS 只出现在第 2 条的兼容名单中）。</p>
+<h2 class="region">欧洲</h2>
+<article>
+    <h3>1. 欧盟能源部长就电网收费改革达成理事会立场：储能电网费不得超过其造成的成本，电网费须含分时元素</h3>
+    <div class="tags"><span class="tag">政策</span><span class="tag">欧盟</span><span class="tag">电网费</span><span class="tag">动态电价</span><span class="tag">智能电表</span></div>
+    <div class="img">配图：<a href="https://www.ess-news.com/wp-content/uploads/2026/12/d1c03bd9-eae3-4c07-9034-dbec6c2a766d-2048x1365-1.jpg" target="_blank" rel="noopener">查看原图</a> · 图片来源：ESS News（页面标注：Council Of Europe）</div>
+    <p>欧盟能源部长就修订《电力市场条例》（EU 2019/943）中电网收费规则的法规达成理事会谈判立场（文件号 16449/26），欧委会今年 7 月提出该提案。按理事会文本，储能的电网费要反映其"可衡量"的系统效益，并以其给电网造成的成本为上限，"禁止重复收费"扩展为禁止超额收费；电网费应包含静态或动态的分时元素；智能电表覆盖率目标为 2030 年底 50%、2033 年底 75%。理事会删去了欧委会通过授权法案统一电价结构的权力，改由 ACER 制定电价信息的统一公布模板。</p>
+    <p class="meta"><b>适用地区：</b>欧盟 · <b>状态：</b>理事会谈判立场已确定；欧洲议会尚未形成立场（ITRE 报告员为 Bruno Tobback），之后由立陶宛轮值主席国与议会谈判，尚未通过</p>
+    <div class="meta">2026-12-11 · ESS News · <a href="https://www.ess-news.com/2026/12/11/eu-ministers-back-cost-cap-on-battery-storage-grid-charges/" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="analysis"><b>【分析】</b>"电网费含分时元素"一旦写进欧盟法规，各国的分时或动态电网费（如德国 §14a 模块 3、荷兰和弗拉芒的讨论）都会加快落地，AI 模式要能同时优化电能量价格和电网费。建议在动态电价数据接入（如 Flatpeak）中把电网费作为独立字段建模，而不是只接批发价。</div>
+  </article>
+<article>
+    <h3>2. 法国 Hello Watt 的"Rachat Piloté"加入户储调度：每年至少 100 欧元奖励，首批只支持华为和 Fox ESS 电池</h3>
+    <div class="tags"><span class="tag">VPP</span><span class="tag">聚合商</span><span class="tag">法国</span><span class="tag">竞品</span></div>
+    <div class="img">配图：<a href="https://cdn.hellowatt.fr/media/blog/pictures/offre-rachat-pilot%C3%A9-batterie.jpg" target="_blank" rel="noopener">查看原图</a> · 图片来源：Hello Watt</div>
+    <p>Hello Watt 在蒙彼利埃 Energaïa 论坛宣布，其 9 月推出的余电收购服务"Rachat Piloté"（以 4 欧分/kWh 收购上网电量，约为 6 月起 EDF OA 新装电价 1.1 欧分的四倍，12 个月保价）新增户储调度：Hello Watt 可在电网紧张时让电池放电、在需求低时从电网充电，以自用优先，平均每天最多增加约一个循环；10 kWh 电池每年至少多得 100 欧元。据 Hello Watt 官网，基础收购服务支持华为、APsystems、Atmoce、Hoymiles、Bourgeois Global 和 Fox ESS 的逆变器，但电池调度目前只支持华为和 Fox ESS 电池（须配同品牌逆变器）。</p>
+    <div class="meta">2026-12-10 · Les Énergies Renouvelables（法文）· <a href="https://www.les-energies-renouvelables.eu/article/actualites/energies/hello-watt-remunere-pilotage-batteries-solaires-2912/" target="_blank" rel="noopener">原文链接</a> · 另见 <a href="https://www.hellowatt.fr/blog/rachat-pilote-batterie/" target="_blank" rel="noopener">Hello Watt 官网说明</a>（2026-12-11 更新）</div>
+    <div class="analysis"><b>【分析】</b>ATMOCE 已在 Hello Watt 的逆变器兼容名单上，但电池调度的首批名单里只有华为和 Fox ESS，法国安装商推荐储能时可能因此倾向这两家。建议由法国团队尽快与 Hello Watt 确认电池调度的接入要求（云 API 还是本地协议），把 ATMOCE 电池加入第二批，并同步更新 VPP 伙伴跟踪清单。</div>
+  </article>
+<article>
+    <h3>3. Uniper 与 Flower 签署 96 MW 储能"虚拟容量收购"协议：7 年期，2028 年 4 月起执行</h3>
+    <div class="tags"><span class="tag">聚合商</span><span class="tag">Flower</span><span class="tag">德国</span><span class="tag">灵活性交易</span></div>
+    <div class="img">配图：<a href="https://www.solarserver.de/wp-content/uploads/Ampel_Einigung_beim_Gebaeudeenergiegesetz-1-1-1-1-1_social.jpg" target="_blank" rel="noopener">查看原图</a> · 图片来源：Solarserver / Yingyaipumi, stock.adobe.com（示意图）</div>
+    <p>德国能源企业 Uniper 与瑞典灵活性聚合商 Flower 签署一份为期七年的"虚拟容量收购协议"，从 2028 年 4 月 1 日起，Uniper 获得 96 MW 的灵活调节容量。这部分容量不固定对应某一座储能电站，而是来自 Flower 在德国的储能项目组合，由 Flower 负责商业优化；公告未披露具体项目和可用电量（MWh）。这是 Flower 在德国的第二份长期"代运营收费"（tolling）协议，双方还表示将评估在其他欧洲灵活性市场合作。</p>
+    <div class="meta">2026-12-11 · Solarserver（德文）· <a href="https://www.solarserver.de/2026/12/11/uniper-sichert-sich-96-mw-batterieflexibilitaet-von-flower/" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="analysis"><b>【分析】</b>Flower 正把"组合化的储能灵活性"卖给大型公用事业公司做长期收购，聚合规模越大，议价能力越强。ATMOCE 与 Flower 的合作协议正在审阅中，可以借此评估户用和工商业储能能否进入 Flower 的资产组合，以及云平台在可用率、调度执行记录方面需要满足哪些指标。</div>
+  </article>
+<article>
+    <h3>4. 后续进展：荷兰售电公司 Sunergy 呼吁户储双重能源税退还不应绑定售电合同，用 EMS 数据计量电池充放电</h3>
+    <div class="tags"><span class="tag">荷兰</span><span class="tag">户储</span><span class="tag">计量</span><span class="tag">后续进展</span></div>
+    <div class="img">配图：<a href="https://solarmagazine.nl/u/news/belastingdienst-andre-muller-dreamstimecom1920a.webp" target="_blank" rel="noopener">查看原图</a> · 图片来源：Solar &amp; Storage Magazine / © André Muller | Dreamstime.com（示意图）</div>
+    <p>接 12-11 期第 3 条：荷兰 2027 年 1 月 1 日起允许售电公司对户储"先存后回送"的电网电量免征能源税，但这不是义务，部分售电公司只给同时购电的客户退税。售电公司 Sunergy 呼吁行业不要把退税与售电合同绑定，并表示 2027 年 1 月 1 日起将自动为其全部户储客户按新规则结算。Sunergy 指出退税需要知道电池从电网充入、再回送的电量，这可以由电池控制系统记录；其自研的 SlimmeRik 盒子可连接任意品牌的电池、光伏和充电桩，并邀请其他售电公司讨论共享这类数据。</p>
+    <p class="meta"><b>适用地区：</b>荷兰 · <b>状态：</b>退税规则 2027-01-01 起可适用（售电公司自愿）；Sunergy 的数据共享为行业倡议，尚无统一标准</p>
+    <div class="meta">2026-12-12 · Solar &amp; Storage Magazine（荷兰文）· <a href="https://solarmagazine.nl/nieuws-zonne-energie/i45577/teruggave-dubbele-energiebelasting-op-thuisbatterij-mag-niet-afhangen-van-je-energieleverancier" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="analysis"><b>【分析】</b>荷兰正在形成"用 EMS 数据而非独立电表计量电池电量"的做法，谁能把可信的电池充放电数据交给售电公司，谁的用户就更容易拿到退税。建议研发评估从 ATMOCE 云平台按户导出"电网充入 / 回送"电量的接口，并请比荷卢团队接触 Sunergy 及其他售电公司，了解数据格式和认可条件。</div>
+  </article>
+<article>
+    <h3>5. 弗拉芒电网电压问题致逆变器停机：今年前 8 个月 1,212 起投诉，部分用户要等 1–2 年</h3>
+    <div class="tags"><span class="tag">比利时</span><span class="tag">售后服务</span><span class="tag">电网质量</span><span class="tag">逆变器</span></div>
+    <div class="img">配图：<a href="https://solarmagazine.nl/u/news/trafostroomnet-fluvius1920.webp" target="_blank" rel="noopener">查看原图</a> · 图片来源：Solar &amp; Storage Magazine / © Fluvius</div>
+    <p>弗拉芒能源部长 Depraetere 在答复议员质询时援引 Fluvius 数据：2026 年 1–8 月共有 1,212 起逆变器停机投诉，其中 920 起由电网（主要是电压问题）引起、292 起出在用户自家线路；年度投诉量已从 2023 年的 5,100 多起降至 2025 年约 2,200 起。920 起电网原因投诉中，509 起 30 天内解决，167 起因需新建配电站等原因要等 1–2 年，另有 102 起截至 8 月底仍在分析。等待超过 30 天的用户可按每 kVA 逆变器容量获得 5 欧元的固定补偿；部长把投诉下降归因于电网加强、利用智能电表数据更快发现问题，以及 Fluvius 开发的电压问题 AI 预测工具。</p>
+    <div class="meta">2026-12-11 · Solar &amp; Storage Magazine（荷兰文）· <a href="https://solarmagazine.nl/nieuws-zonne-energie/i45574/vlaamse-zonnepaneelbezitters-wachten-tot-2-jaar-voor-oplossing-uitvallende-omvormer-aantal-klachten-blijft-wel-dalen" target="_blank" rel="noopener">原文链接</a></div>
+    <div class="analysis"><b>【分析】</b>在比利时，很多"逆变器故障"其实是电网过压保护，若售后无法快速区分，就会产生不必要的上门和换机。建议在 Atmozen 远程诊断中加入"过压脱网"事件识别和电压历史曲线导出，方便安装商直接向 Fluvius 提交投诉证据，同时减少无效售后。</div>
+  </article></main>
+<footer>事实部分来自所列来源；"【分析】"为编者观点。由 Claude 定时检索整理，保留近 7 天。</footer></div></body></html>
