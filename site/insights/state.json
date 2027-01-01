@@ -1,0 +1,283 @@
+{
+ "description": "友商与 VPP/EMS 功能洞察：每期已收录条目（去重依据）。历史记录永久保留，只追加。",
+ "issues": [
+  {
+   "date": "2027-01-01",
+   "window": "2026-12-02 至 2027-01-01（首期基线，回溯约 30 天；个别条目为窗口前宣布、窗口内生效或仍在推进，已注明）",
+   "page": "2027-01-01.html",
+   "lead": "法国 Hello Watt 把\"受控回购\"扩展到户储电池调度，按电池容量给用户年度奖励，并在逆变器兼容名单中点名 Atmoce——这是 ATMOCE 在法国进入 VPP 收益分成场景的直接窗口。",
+   "points": [
+    "Hello Watt（法国）：在 4 c€/kWh 余电回购之外新增电池调度奖励（10 kWh 电池每年不少于 100 €），首批只开放 Huawei、Fox ESS 电池；Atmoce 逆变器已在余电回购兼容名单内。",
+    "Enphase：Enphase Assistant 安装商版全球上线，可读取实时设备数据、生成上门前服务报告、经安装商批准修改系统设置并发起换件。",
+    "Enphase：针对荷兰 2027-01-01 取消净计量推出 P1 电表 + Shelly 无线计量套件，存量光伏免布 CT 线即可加装 IQ Battery。",
+    "Sigenergy：12 月连发 Sigen Gateway HomeMini 备电网关和 Sigen Sensor S1G 无线传感器（Sub-1G、300 m），并展示 SigenMate 阳台储能与 SigenStor 由同一控制器协调充放电。",
+    "Tesla：Powerwall 2 召回改为远程把可用能量限制在 50%（需 App 4.64.0+），展示了厂商云端对存量设备做安全限额的能力。"
+   ],
+   "items": [
+    {
+     "id": "2027-01-01-enphase-assistant-installer",
+     "n": 1,
+     "object": "Enphase",
+     "object_type": "OEM",
+     "section": "platform",
+     "market": "全球",
+     "title": "Enphase Assistant 安装商版全球上线：读实时设备数据、上门前自动出服务报告、经批准远程改设置并发起换件",
+     "sources": [
+      {
+       "date": "2026-12-16",
+       "name": "Enphase 新闻稿（GlobeNewswire，经 Finviz 转载）",
+       "url": "https://finviz.com/news/434146/enphase-energy-advances-ai-powered-customer-support-and-expands-enphase-care"
+      }
+     ],
+     "screenshot": null,
+     "image_link": null
+    },
+    {
+     "id": "2027-01-01-tesla-pw2-recall-50pct",
+     "n": 2,
+     "object": "Tesla Energy",
+     "object_type": "OEM",
+     "section": "platform",
+     "market": "北美（英国待确认）",
+     "title": "Powerwall 2 召回改为远程限能 50%，需 Tesla App 4.64.0+ 查看更换选项",
+     "sources": [
+      {
+       "date": "2026-12-19",
+       "name": "TeslAnt",
+       "url": "https://teslant.com/en/news/tesla-powerwall-2-recall-50-percent-energy-limit-powerwall-3-replacement-2026-12"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://images.teslant.com/article/1797718957889471986.jpg"
+    },
+    {
+     "id": "2027-01-01-anker-energy-snapshot-2026",
+     "n": 3,
+     "object": "Anker SOLIX",
+     "object_type": "OEM",
+     "section": "app",
+     "market": "德国等",
+     "title": "Anker Power App 推出\"Energy Snapshot 2026\"个人年度能源回顾，可分享、可社区比较",
+     "sources": [
+      {
+       "date": "2026-12-18",
+       "name": "smartzone.de",
+       "url": "https://www.smartzone.de/anker-solix-energy-snapshot-2026/"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://www.smartzone.de/wp-content/uploads/2026/12/anker-solix-energy-snapshot-2026/anker-solix-energy-snapshot-banner-i.jpg"
+    },
+    {
+     "id": "2027-01-01-tesla-app-passport-energy-sites",
+     "n": 4,
+     "object": "Tesla Energy",
+     "object_type": "OEM",
+     "section": "app",
+     "market": "全球",
+     "title": "Tesla App 4.63.5 上线 Powerwall/光伏年度回顾，4.64 代码显示将支持合并同一地址的多个能源站点",
+     "sources": [
+      {
+       "date": "2026-12-20",
+       "name": "TeslAnt（更新至 12-29）",
+       "url": "https://teslant.com/en/changelog/tesla-app-4-64-cybercab-support-2026-12"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://images.teslant.com/article/1797733177812202107.jpg"
+    },
+    {
+     "id": "2027-01-01-hellowatt-battery-pilot",
+     "n": 5,
+     "object": "Hello Watt",
+     "object_type": "VPP",
+     "section": "ems",
+     "market": "法国",
+     "title": "\"受控回购\"扩展到户储电池调度：余电 4 c€/kWh + 电池年度奖励，Atmoce 在逆变器兼容名单内",
+     "sources": [
+      {
+       "date": "2026-12-15",
+       "name": "L'Echo du Solaire",
+       "url": "https://www.lechodusolaire.fr/hello-watt-ajoute-le-pilotage-des-batteries-a-son-rachat-du-surplus-solaire-des-particuliers/"
+      },
+      {
+       "date": "2026-12-09",
+       "name": "Tecsol Quotidien",
+       "url": "https://tecsol-quotidien.fr/energaia-hello-watt-remunere-le-pilotage-des-batteries-solaires-residentielles/"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://www.lechodusolaire.fr/wp-content/uploads/2026/12/hello-watt-application-rachat-pilote-batterie.jpg"
+    },
+    {
+     "id": "2027-01-01-enphase-nl-wireless-metering",
+     "n": 6,
+     "object": "Enphase",
+     "object_type": "OEM",
+     "section": "ems",
+     "market": "荷兰",
+     "title": "荷兰推出无线计量改造套件：P1 电表读数 + Shelly 光伏计量，免布 CT 线为存量光伏加装 IQ Battery",
+     "sources": [
+      {
+       "date": "2026-12-09",
+       "name": "Enphase 新闻稿（GlobeNewswire，经 Finviz 转载）",
+       "url": "https://finviz.com/news/431675/enphase-energy-makes-battery-upgrades-simpler-in-the-netherlands"
+      }
+     ],
+     "screenshot": null,
+     "image_link": null
+    },
+    {
+     "id": "2027-01-01-sigen-gateway-homemini-sensor-s1g",
+     "n": 7,
+     "object": "Sigenergy",
+     "object_type": "OEM",
+     "section": "ems",
+     "market": "全球（户用）",
+     "title": "连发 Sigen Gateway HomeMini 备电网关与 Sigen Sensor S1G 无线传感器，主打 Sub-1G 免路由器调试",
+     "sources": [
+      {
+       "date": "2026-12-24",
+       "name": "pv magazine（Sigenergy 新闻稿）",
+       "url": "https://www.pv-magazine.com/press-releases/smaller-easier-smarter-sigenergy-unveils-sigen-gateway-homemini-for-flexible-whole-home-backup/"
+      },
+      {
+       "date": "2026-12-28",
+       "name": "Sigenergy 官网新闻",
+       "url": "https://www.sigenergy.com/en/company-news/1268a9bb-eb49-4172-abe2-46ffa2dc357c"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://wwwstatic.sigenergy.com/upload/2026-12-28/1798458653734_f12def78-fc1d-4eb2-acf8-08a00bb6613c.jpg"
+    },
+    {
+     "id": "2027-01-01-sigen-mate-stor-one-controller",
+     "n": 8,
+     "object": "Sigenergy",
+     "object_type": "OEM",
+     "section": "ems",
+     "market": "德国",
+     "title": "Sustainable Solutions 展示 SigenMate 阳台储能与 SigenStor 户储\"同一控制器\"协调充放电",
+     "sources": [
+      {
+       "date": "2026-12-04",
+       "name": "ESS News",
+       "url": "https://www.ess-news.com/2026/12/04/key-takeaways-from-sustainable-solutions-2026-in-dusseldorf-germany/"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://www.ess-news.com/wp-content/uploads/2026/12/sustainable-solutions-duesseldorf-2026.jpg"
+    },
+    {
+     "id": "2027-01-01-anker-nordpool-auto-tariff",
+     "n": 9,
+     "object": "Anker SOLIX",
+     "object_type": "OEM",
+     "section": "ems",
+     "market": "欧洲 32 国",
+     "title": "Anker Power App 的 Nord Pool 接入于 12-31 停用，动态电价统一改走 Auto Tariff（830+ 家供应商）",
+     "sources": [
+      {
+       "date": "2026-10-26",
+       "name": "tink.de（引用 App 3.25.0 更新说明）",
+       "url": "https://www.tink.de/blog/anker-nordpool-endet-am-31-dezember/"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://www.tink.de/blog/wp-content/uploads/2026/10/anker-solix-nordpool-ende.webp"
+    },
+    {
+     "id": "2027-01-01-sigen-sigenagent-re-plus",
+     "n": 10,
+     "object": "Sigenergy",
+     "object_type": "OEM",
+     "section": "ai",
+     "market": "北美",
+     "title": "RE+ 2026 在北美推出 SigenAgent 驱动的 mySigen：AI Assistant 自然语言控制 + AI Mode 买/存/卖优化",
+     "sources": [
+      {
+       "date": "2026-12-03",
+       "name": "GlobeNewswire（Sigenergy 新闻稿）",
+       "url": "https://www.globenewswire.com/news-release/2026/12/03/3414440/0/en/sigenergy-showcases-new-home-energy-innovation-at-re-2026-underscoring-its-long-term-commitment-to-north-america.html"
+      },
+      {
+       "date": "2026-10-27",
+       "name": "App Store mySigen 更新记录",
+       "url": "https://apps.apple.com/de/app/mysigen/id6446836171?l=en-GB"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://ml.globenewswire.com/Resource/Download/43fa47f3-ce0b-408d-b61b-421dfa0373ac"
+    },
+    {
+     "id": "2027-01-01-anker-poweros-december-preview",
+     "n": 11,
+     "object": "Anker SOLIX",
+     "object_type": "OEM",
+     "section": "ai",
+     "market": "欧洲（按机型/市场开放）",
+     "title": "PowerOS 能源 Agent 路线：12 月预告\"意图识别\"与每日能源报告，上线情况待核实",
+     "sources": [
+      {
+       "date": "2026-10-29",
+       "name": "techreviewer（Anker 新闻稿）",
+       "url": "https://en.techreviewer.de/anker-solix-poweros-major-update-brings-ai-energy-management-negative-price/"
+      },
+      {
+       "date": "2026-11-03",
+       "name": "T3",
+       "url": "https://www.t3.com/home-living/smart-home/anker-solix-introduces-new-poweros-features-to-help-households-save-on-energy-bills"
+      }
+     ],
+     "screenshot": null,
+     "image_link": "https://www.techreviewer.de/wp-content/uploads/2026/10/anker-solix-hero.jpg"
+    }
+   ],
+   "roadmap": [
+    {
+     "name": "Tesla App 4.64.0",
+     "date": "2026-12-20",
+     "text": "正式说明仅 \"Cybercab support\"；Powerwall 2 召回需此版本及以上查看更换选项。4.64.2 于 12-29 推送。",
+     "url": "https://teslant.com/en/changelog/tesla-app-4-64-cybercab-support-2026-12"
+    },
+    {
+     "name": "Sigen Gateway HomeMini / Sigen Sensor S1G",
+     "date": "2026-12-24 / 12-28",
+     "text": "思格发布，未公布价格和上市时间。",
+     "url": "https://www.sigenergy.com/en/newsroom/news"
+    },
+    {
+     "name": "Enphase IQ System Controller 4（美国）",
+     "date": "2026-12-14",
+     "text": "开始在美国发货：200 A 入户级微电网互联设备，支持最高 100 A 发电机接入，属第 4 代 Enphase Energy System。",
+     "url": "https://finviz.com/news/433083/enphase-energy-begins-shipping-iq-system-controller-4-in-the-united-states-bringing-whole-home-backup-and-generator-integration-to-more-homes"
+    },
+    {
+     "name": "Anker Power App 3.25.0",
+     "date": "2026-10-25 推送",
+     "text": "Nord Pool 接入于 2026-12-31 停用，改用 Auto Tariff。",
+     "url": "https://www.tink.de/blog/anker-nordpool-endet-am-31-dezember/"
+    },
+    {
+     "name": "Anker PowerOS 12 月功能",
+     "date": "预告",
+     "text": "Intent-Aware 意图识别、每日能源报告；本期未见正式上线公告。",
+     "url": "https://www.t3.com/home-living/smart-home/anker-solix-introduces-new-poweros-features-to-help-households-save-on-energy-bills"
+    },
+    {
+     "name": "mySigen 4.2.0",
+     "date": "10-27（基线）",
+     "text": "英国 SigenAI 电价套餐推荐、澳洲免费电时段模式。",
+     "url": "https://apps.apple.com/de/app/mysigen/id6446836171?l=en-GB"
+    },
+    {
+     "name": "Fox ESS Avocado 插电式储能",
+     "date": "计划 2027 年初",
+     "text": "在 Sustainable Solutions 2026 首次于德国展出。",
+     "url": "https://www.ess-news.com/2026/12/04/key-takeaways-from-sustainable-solutions-2026-in-dusseldorf-germany/"
+    }
+   ],
+   "screenshots": 0
+  }
+ ]
+}
